@@ -1,0 +1,2 @@
+-- Core initial migration is represented by prisma/schema.prisma.
+-- Run prisma migrate dev/deploy to materialize the complete PostgreSQL schema.

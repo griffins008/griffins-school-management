@@ -1,0 +1,8 @@
+node_modules
+.next
+.git
+.azure
+.env
+.env.*
+coverage
+npm-debug.log*

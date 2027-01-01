@@ -1,0 +1,10 @@
+name: griffins-school
+services:
+  web:
+    project: .
+    host: containerapp
+    language: docker
+    docker:
+      path: Dockerfile
+      image: griffins-web
+      remoteBuild: true
